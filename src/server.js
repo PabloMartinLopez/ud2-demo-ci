@@ -69,8 +69,9 @@ app.get('/health', (req, res)=>{
     status: 'UP',
     timestamp: new Date(),
     uptime: process.uptime()
-  })
+   })
 });
+
 
 // Ponemos el servidor a "escuchar" en el puerto definido
 app.listen(PORT, () => {
